@@ -1,0 +1,21 @@
+{
+  "tableData": {
+    "columns": ["Actividad", "Enlace"],
+    "rows": [
+      [
+        "Presentación del Ágora",
+        {
+          "label": "Abrir documento",
+          "href": "https://unadvirtualedu-my.sharepoint.com/personal/ltpelayoc_unadvirtual_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fltpelayoc%5Funadvirtual%5Fedu%5Fco%2FDocuments%2FVID%2D20261204%2DWA0013%2Emp4&ga=1"
+        }
+      ],
+      [
+        "Banner audiovisual",
+        {
+          "label": "Abrir documento",
+          "href": "https://unadvirtualedu-my.sharepoint.com/:v:/g/personal/ltpelayoc_unadvirtual_edu_co/IQCWuR_Gq0pfTrfMo5zBqfOaAXoUmWTdAWcOpjHpr1ddjHI?e=3ksnmJ"
+        }
+      ]
+    ]
+  }
+}

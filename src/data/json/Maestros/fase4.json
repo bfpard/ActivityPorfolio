@@ -1,16 +1,4 @@
 {
-  "tableData": {
-    "columns": ["Actividad", "Enlace"],
-    "rows": [
-      [
-        "Diario de campo",
-        {
-          "label": "Abrir documento",
-          "href": "https://docs.google.com/document/d/18339yJ0AD5I7Eg8XEHemGGa_GmiaKQg_/edit?usp=sharing&ouid=104314378741176562991&rtpof=true&sd=true"
-        }
-      ]
-    ]
-  },
   "activityInfo": {
     "title": "Informe de Resultados de Actividades",
     "description": "Resumen consolidado de las actividades realizadas, los resultados obtenidos y las evidencias recopiladas durante el desarrollo de la actividad.",
