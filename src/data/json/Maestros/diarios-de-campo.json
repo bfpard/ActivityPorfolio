@@ -1,0 +1,31 @@
+{
+  "tableData": {
+    "columns": ["Fase", "Actividad", "Enlace"],
+    "rows": [
+      [
+        "Fase 2",
+        "Diario de campo",
+        {
+          "label": "Abrir documento",
+          "href": "https://unadvirtualedu-my.sharepoint.com/:w:/g/personal/kdazaco_unadvirtual_edu_co/IQDgi1G6dD0_RZQyvHv6c_zPAT0HG-RZM-1f-dZkeSVbZQs?e=OQO6zv"
+        }
+      ],
+      [
+        "Fase 3",
+        "Diario de campo",
+        {
+          "label": "Abrir documento",
+          "href": "https://docs.google.com/document/d/1gcA01s6w7SC2HxvKZ5b6tMweF03qZBHM/edit?usp=sharing&ouid=104314378741176562991&rtpof=true&sd=true"
+        }
+      ],
+      [
+        "Fase 4",
+        "Diario de campo",
+        {
+          "label": "Abrir documento",
+          "href": "https://docs.google.com/document/d/18339yJ0AD5I7Eg8XEHemGGa_GmiaKQg_/edit?usp=sharing&ouid=104314378741176562991&rtpof=true&sd=true"
+        }
+      ]
+    ]
+  }
+}
